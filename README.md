@@ -4,6 +4,10 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=900&color=EA580C&center=true&vCenter=true&width=520&height=40&lines=Desenvolvedor+Full+Stack;Rust+%7C+TypeScript+%7C+PostgreSQL;Observabilidade%2C+SRE+e+IA" alt="Desenvolvedor Full Stack" />
 
+<br>
+
+<a href="https://www.instagram.com/victorfaustino2907"><img src="https://img.shields.io/badge/@victorfaustino2907-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram @victorfaustino2907" /></a>
+
 </div>
 
 ## 👋 Olá!
